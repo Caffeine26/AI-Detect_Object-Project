@@ -1,0 +1,7 @@
+# Dataset configuration for YOLOv8
+train: data/cleaned/images/train
+val: data/cleaned/images/val
+test: data/cleaned/images/test  # optional, used for evaluation after training
+
+nc: 1  # number of classes
+names: ['Carrot']
